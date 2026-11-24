@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#16141e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>RPG de Captura</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="stage">
+    <canvas id="screen"></canvas>
+    <div id="panels"></div>
+  </div>
+  <aside id="hud"></aside>
+  <div id="controls">
+    <div class="dpad">
+      <button data-key="up" class="d up" aria-label="Cima"></button>
+      <button data-key="left" class="d left" aria-label="Esquerda"></button>
+      <button data-key="right" class="d right" aria-label="Direita"></button>
+      <button data-key="down" class="d down" aria-label="Baixo"></button>
+      <span class="hub"></span>
+    </div>
+    <div class="mid">
+      <button data-key="menu" class="pill">MENU</button>
+    </div>
+    <div class="ab">
+      <button data-key="b" class="round b">B</button>
+      <button data-key="a" class="round a">A</button>
+    </div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

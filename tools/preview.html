@@ -1,0 +1,18 @@
+<!doctype html><html><body style="background:#2a2f3a;margin:0">
+<canvas id="c" width="1000" height="780"></canvas>
+<script type="module">
+import { creatureFrame } from '../src/gfx/creatures.js';
+const c = document.getElementById('c'), ctx = c.getContext('2d');
+ctx.imageSmoothingEnabled = false;
+const sps = ['rapino','tisna','conchim','brital','musgolo','brasal'];
+const t = parseFloat(new URLSearchParams(location.search).get('t') || '0.1');
+sps.forEach((sp, i) => {
+  ['front','back','side'].forEach((v, j) => {
+    ctx.drawImage(creatureFrame(sp, v, t, 64), 10 + j*132, 6 + i*128, 128, 128);
+  });
+  ctx.drawImage(creatureFrame(sp, 'front', t, 22), 420, 6 + i*128, 66, 66);
+  ctx.drawImage(creatureFrame(sp, 'side', t, 22), 500, 6 + i*128, 66, 66);
+  ctx.drawImage(creatureFrame(sp, 'back', t, 22), 580, 6 + i*128, 66, 66);
+});
+window.done = true;
+</script></body></html>

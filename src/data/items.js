@@ -1,0 +1,20 @@
+// kind: capture | heal | tool | material | food | key
+export const ITEMS = {
+  laco:       { name: 'Laço de Captura', kind: 'capture', price: 20, desc: 'Cordão trançado que envolve e prende uma criatura selvagem enfraquecida.' },
+  curativo:   { name: 'Curativo', kind: 'heal', heal: 20, price: 15, desc: 'Recupera 20 PV de uma criatura viva.' },
+  pao:        { name: 'Pão Duro', kind: 'food', price: 5, desc: 'Comida simples. Ainda sem uso no recorte atual.' },
+  lamina:     { name: 'Lâmina de Extração', kind: 'tool', desc: 'Faca velha, mas afiada. Permite abater e extrair tecidos.' },
+  picareta:   { name: 'Picareta', kind: 'tool', desc: 'Para extrair de criaturas de estrutura mineral.' },
+  tufo:       { name: 'Tufo de Pelo', kind: 'material', sell: 3, desc: 'Material comum de roedores.' },
+  incisivo:   { name: 'Incisivo', kind: 'material', sell: 10, desc: 'Dente extraído de um roedor abatido.' },
+  pena:       { name: 'Pena', kind: 'material', sell: 3, desc: 'Material comum de aves.' },
+  bico:       { name: 'Bico', kind: 'material', sell: 12, desc: 'Extraído de uma ave abatida.' },
+  gel:        { name: 'Gel Aquático', kind: 'material', sell: 4, desc: 'Material comum de criaturas aquáticas.' },
+  pele_umida: { name: 'Pele Úmida', kind: 'material', sell: 13, desc: 'Extraída de uma criatura aquática abatida.' },
+  cascalho:   { name: 'Cascalho', kind: 'material', sell: 4, desc: 'Material comum de criaturas minerais.' },
+  nucleo:     { name: 'Núcleo Mineral', kind: 'material', sell: 18, desc: 'Exige picareta para extrair.' },
+  folha:      { name: 'Folha', kind: 'material', sell: 3, desc: 'Material comum de criaturas vegetais.' },
+  fibra:      { name: 'Fibra Vegetal', kind: 'material', sell: 14, desc: 'Extraída de uma criatura vegetal abatida.' },
+  cinza:      { name: 'Cinza Quente', kind: 'material', sell: 5, desc: 'Material comum de criaturas ígneas.' },
+  presa:      { name: 'Presa', kind: 'material', sell: 20, desc: 'Extraída de um predador ígneo abatido.' },
+};
